@@ -73,6 +73,8 @@ While designing how lists would be shared with other people, the agents proposed
 
 The other case was session replay, which records what happens on screen so that a visit can be watched back. While adding analytics to Thelo, we used this site's setup as a reference. The agent recommended against replay on this site, which made sense, and it is off here. It then carried the same recommendation over to Thelo, and there I disagreed. I want replay available so I can dogfood this kind of tool and see whether it shows me anything about how the app is used.
 
+_Update, December 2026: I have since removed PostHog from this site._
+
 Replay is on for signed-in members only, which today means my partner and me. She agreed without much concern, trusting me. She knows I can see what she clicks and does in the app, and that I can see and edit pretty much everything in her account, all the time, because I run it.
 
 Guests in the demo and visitors who are not signed in are never recorded, though the demo does send ordinary usage analytics such as page views and clicks.
